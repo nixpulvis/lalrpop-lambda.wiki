@@ -1,3 +1,4 @@
+- [Stanford Plato](https://plato.stanford.edu/entries/lambda-calculus)
 - [Online JS Evaluator](http://lambda.jimpryor.net/code/lambda_evaluator/)
 - [UMich Slides](https://web.eecs.umich.edu/~weimerw/2006-655/lectures/weimer-655-11.pdf)
 - [Cornell Capture Avoiding Substitution](https://www.cs.cornell.edu/courses/cs3110/2019sp/textbook/interp/subst_lambda.html)
