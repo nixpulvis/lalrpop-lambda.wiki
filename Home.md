@@ -1,1 +1,1 @@
-Welcome to the lalrpop-lambda wiki!
+Cat got your tongue?
